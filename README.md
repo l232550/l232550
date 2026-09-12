@@ -11,7 +11,7 @@
 ```javascript
 const tooba = {
   role: "Multipassionate Software Engineering Senior @ FAST NUCES",
-  currentlyLearning: "Data Science,Agentic AI, GIS & Remote Sensing",
+  currentlyLearning: "Social Networks, Information Security, GIS & Remote Sensing",
   funFact: "My dad says I can do anything."
 };
 ```
