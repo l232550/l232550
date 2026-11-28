@@ -115,7 +115,9 @@ const tooba = {
 
 ### 📈 Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=l232550&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <a href="https://github.com/l232550">
+    <img src="https://github-act-graph.rodriaum.com/graph?username=l232550&theme=tokyo-night&hide_border=true" alt="Tooba's GitHub Activity Graph" />
+  </a>
 </p>
 
 ### 🌅 Always Remember
