@@ -1,23 +1,23 @@
-<!-- Banner -->
+ <!-- Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;Skilled+in+C%2B%2B&font=Fira+Code&color=007ACC&width=600&pause=800" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;AI+%26+Data+Science+Enthusiast;Skilled+in+C%2B%2B;Exploring+GIS+%26+Remote+Sensing&font=Fira+Code&color=007ACC&width=650&pause=800&center=true" alt="Typing SVG">
 </p>
 
-
-### ☁️ Peace be upon you, I'm Tooba Nadeem  
-> *Fueled by curiosity and coffee ☕ — learning every day, from everywhere.*     
-
+### ☁️ Peace be upon you, I'm Tooba Nadeem!
+> *Fueled by curiosity and coffee ☕ — learning every day, from everywhere.*
 
 ```javascript
 const tooba = {
   role: "Multipassionate Software Engineering Senior @ FAST NUCES",
-  currentlyLearning: "Social Networks, Information Security, GIS & Remote Sensing",
+  exploring: ["AI/ML", "Data Science", "GIS & Remote Sensing"],
+  currentlyLearning: ["Social Networks", "Information Security"],
   funFact: "My dad says I can do anything."
 };
 ```
+
 ### My Technical Stack
 
-### 🛠️ Programming Languages 
+### 🛠️ Programming Languages
 <p>
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
   <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
@@ -59,6 +59,12 @@ const tooba = {
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21F?style=flat-square&logo=huggingface&logoColor=black" />
 </p>
 
+### 🤖 AI Tools & Coding Assistants
+<p>
+  <img alt="Google Antigravity" src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+</p>
+
 ### 💻 Development Tools
 <p>
   <img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" />
@@ -85,8 +91,7 @@ const tooba = {
   <img alt="Hoppscotch" src="https://img.shields.io/badge/Hoppscotch-31C48D?style=flat-square&logo=hoppscotch&logoColor=white" />
 </p>
 
-
-### 💻 Operating Systems 
+### 💻 Operating Systems
 <p>
   <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
   <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
@@ -94,8 +99,9 @@ const tooba = {
   <img alt="ChromeOS" src="https://img.shields.io/badge/ChromeOS-4285F4?style=flat-square&logo=google-chrome&logoColor=white" />
 </p>
 
+---
 
-### 📫 Get in Touch  
+### 📫 Get in Touch
 <p>
   <a href="https://www.linkedin.com/in/tooba-nadeem/">
     <img alt="LinkedIn Follow" src="https://img.shields.io/badge/LinkedIn-Follow-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
@@ -105,13 +111,10 @@ const tooba = {
   </a>
 </p>
 
-
-
 ### 📈 Contribution Graph
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=l232550&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
-
 
 ### 🌅 Always Remember
 <p align="center">
@@ -120,7 +123,6 @@ const tooba = {
 <p align="center">
   <em>'Allah doesn't burden a soul beyond that it can bear.'</em>
 </p>
-
 
 <p align="center">
   <i>⭐️ From <a href="https://github.com/l232550">Tooba Nadeem</a> - Let's connect and build something amazing together! ⭐️</i>
