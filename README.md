@@ -1,6 +1,6 @@
- <!-- Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;AI+%26+Data+Science+Enthusiast;Skilled+in+C%2B%2B;Exploring+GIS+%26+Remote+Sensing&font=Fira+Code&color=007ACC&width=650&pause=800&center=true" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;AI+%26+Data+Science+Enthusiast;Exploring+Agentic+Coding;GIS+%26+Remote+Sensing+Enthusiast&font=Fira+Code&color=007ACC&width=650&pause=800&center=true" alt="Typing SVG">
 </p>
 
 ### ☁️ Peace be upon you, I'm Tooba Nadeem!
@@ -61,8 +61,9 @@ const tooba = {
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21F?style=flat-square&logo=huggingface&logoColor=black" />
 </p>
 
-### 🤖 AI Tools & Coding Assistants
+### 🤖 AI Tools, Coding Assistants & Agentic Development
 <p>
+  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
   <img alt="Google Antigravity" src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" />
 </p>
