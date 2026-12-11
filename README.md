@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;AI+%26+Data+Science+Enthusiast;Exploring+Agentic+Coding;GIS+%26+Remote+Sensing+Enthusiast&font=Fira+Code&color=007ACC&width=650&pause=800&center=true" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Software+Engineer;AI+%26+Data+Science+Enthusiast;Exploring+Agentic+Coding;Working+on+GIS+%26+Remote+Sensing+&font=Fira+Code&color=007ACC&width=650&pause=800&center=true" alt="Typing SVG">
 </p>
 
 ### ☁️ Peace be upon you, I'm Tooba Nadeem!
@@ -9,8 +9,8 @@
 ```javascript
 const tooba = {
   role: "Multipassionate Software Engineering Senior @ FAST NUCES",
-  exploring: ["AI/ML", "Data Science", "GIS & Remote Sensing"],
-  currentlyLearning: ["Social Networks", "Information Security"],
+  loves: ["AI & Data Science"],
+  currentlyLearning: ["Information Security"],
   funFact: "My dad says I can do anything."
 };
 ```
