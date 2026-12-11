@@ -9,8 +9,8 @@
 ```javascript
 const tooba = {
   role: "Multipassionate Software Engineering Senior @ FAST NUCES",
-  loves: ["AI & Data Science"],
-  currentlyLearning: ["Information Security"],
+  loves: "AI & Data Science",
+  currentlyLearning: "Information Security",
   funFact: "My dad says I can do anything."
 };
 ```
