@@ -20,7 +20,7 @@ const tooba = {
 
 <!-- My Technical Stack -->
 
-### 🛠️ Programming Languages
+### Programming Languages
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++"/>
   &nbsp;
@@ -39,7 +39,7 @@ const tooba = {
   <code>x86 Assembly</code>
 </p>
 
-### 🌐 Web Technologies & Frameworks
+### Web Technologies & Frameworks
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="42" alt="HTML5"/>
   &nbsp;
@@ -52,7 +52,7 @@ const tooba = {
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI"/>
 </p>
 
-### 🗄️ Databases
+### Databases
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="MS SQL Server"/>
   &nbsp;
@@ -65,7 +65,7 @@ const tooba = {
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="42" alt="MongoDB"/>
 </p>
 
-### 📊 Data Science & Machine Learning
+### Data Science & Machine Learning
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="42" alt="NumPy"/>
   &nbsp;
@@ -88,7 +88,7 @@ const tooba = {
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="42" alt="Hugging Face"/>
 </p>
 
-### 🤖 AI Tools, Coding Assistants & Agentic Development
+### Agentic Development & Coding Assistants
 <p>
   <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" height="42" alt="GitHub Copilot"/>
   &nbsp;
@@ -99,7 +99,7 @@ const tooba = {
   <img src="https://cdn.simpleicons.org/anthropic/D97757" height="42" alt="Claude Code"/>
 </p>
 
-### 💻 Development Tools
+### Development Tools
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg" height="42" alt="Visual Studio"/>
   &nbsp;
@@ -110,7 +110,7 @@ const tooba = {
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" height="42" alt="Eclipse IDE"/>
 </p>
 
-### ⚙️ Collaboration
+### Collaboration
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git"/>
   &nbsp;
@@ -123,7 +123,7 @@ const tooba = {
   <img src="https://cdn.simpleicons.org/slack/36C5F0" height="42" alt="Slack"/>
 </p>
 
-### 🌐 Servers & Utilities
+### Servers & Utilities
 <p>
   <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="42" alt="XAMPP"/>
   &nbsp;
@@ -136,7 +136,7 @@ const tooba = {
   <img src="https://cdn.simpleicons.org/hoppscotch/31C48D" height="42" alt="Hoppscotch"/>
 </p>
 
-### 💻 Operating Systems
+### Operating Systems
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="42" alt="Windows"/>
   &nbsp;
