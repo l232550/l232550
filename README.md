@@ -15,6 +15,7 @@ const tooba = {
 };
 ```
 
+
 <!-- My Technical Stack -->
 
 ## My Technical Stack
@@ -23,145 +24,145 @@ const tooba = {
 
 ### 🛠️ Programming Languages
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++" title="C++"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="42" alt="C"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="42" alt="C" title="C"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="42" alt="C#"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="42" alt="C#" title="C#"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="42" alt="Bash"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="42" alt="Bash" title="Bash"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" height="42" alt="R"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" height="42" alt="R" title="R"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="42" alt="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="42" alt="Java" title="Java"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="42" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="42" alt="Python" title="Python"/>
   &#8201;
-  <code>x86 Assembly</code>
+  <span title="x86 Assembly"><code>x86 Assembly</code></span>
 </p>
 
 <br>
 
 ### 🌐 Web Technologies & Frameworks
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="42" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="42" alt="HTML5" title="HTML5"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="42" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="42" alt="CSS3" title="CSS3"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="42" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" title="JavaScript"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="42" alt="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="42" alt="PHP" title="PHP"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="42" alt="FastAPI" title="FastAPI"/>
 </p>
 
 <br>
 
 ### 🗄️ Databases
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="MS SQL Server"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="MS SQL Server" title="MS SQL Server"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="42" alt="Oracle Database"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="42" alt="Oracle Database" title="Oracle Database"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" title="PostgreSQL"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="42" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="42" alt="MySQL" title="MySQL"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="42" alt="MongoDB"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="42" alt="MongoDB" title="MongoDB"/>
 </p>
 
 <br>
 
 ### 📊 Data Science & Machine Learning
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="42" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="42" alt="NumPy" title="NumPy"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="42" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="42" alt="Pandas" title="Pandas"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="42" alt="Matplotlib"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="42" alt="Matplotlib" title="Matplotlib"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" height="42" alt="Seaborn"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" height="42" alt="Seaborn" title="Seaborn"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="42" alt="Scikit-learn"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="42" alt="Scikit-learn" title="Scikit-learn"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="42" alt="Jupyter"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="42" alt="Jupyter" title="Jupyter"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" height="42" alt="Kaggle"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" height="42" alt="Kaggle" title="Kaggle"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" height="42" alt="Google Colab"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" height="42" alt="Google Colab" title="Google Colab"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="42" alt="Streamlit"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="42" alt="Streamlit" title="Streamlit"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="42" alt="Hugging Face"/>
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="42" alt="Hugging Face" title="Hugging Face"/>
 </p>
 
 <br>
 
 ### 🤖 Agentic Development & Coding Assistants
 <p>
-  <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" height="42" alt="GitHub Copilot"/>
+  <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" height="42" alt="GitHub Copilot" title="GitHub Copilot"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/cursor/FFFFFF" height="42" alt="Cursor"/>
+  <img src="https://cdn.simpleicons.org/cursor/FFFFFF" height="42" alt="Cursor" title="Cursor"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/google/4285F4" height="42" alt="Google Antigravity"/>
+  <img src="https://cdn.simpleicons.org/google/4285F4" height="42" alt="Google Antigravity" title="Google Antigravity"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" height="42" alt="Claude Code"/>
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" height="42" alt="Claude Code" title="Claude Code"/>
 </p>
 
 <br>
 
 ### 💻 Development Tools
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg" height="42" alt="Visual Studio"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg" height="42" alt="Visual Studio" title="Visual Studio"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="42" alt="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="42" alt="VS Code" title="Visual Studio Code"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" height="42" alt="RStudio"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" height="42" alt="RStudio" title="RStudio"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" height="42" alt="Eclipse IDE"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" height="42" alt="Eclipse IDE" title="Eclipse IDE"/>
 </p>
 
 <br>
 
 ### ⚙️ Collaboration
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="42" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="42" alt="GitHub" title="GitHub"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/jira/2684FF" height="42" alt="Jira"/>
+  <img src="https://cdn.simpleicons.org/jira/2684FF" height="42" alt="Jira" title="Jira"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/clickup/7B68EE" height="42" alt="ClickUp"/>
+  <img src="https://cdn.simpleicons.org/clickup/7B68EE" height="42" alt="ClickUp" title="ClickUp"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/slack/36C5F0" height="42" alt="Slack"/>
+  <img src="https://cdn.simpleicons.org/slack/36C5F0" height="42" alt="Slack" title="Slack"/>
 </p>
 
 <br>
 
 ### 🌐 Servers & Utilities
 <p>
-  <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="42" alt="XAMPP"/>
+  <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="42" alt="XAMPP" title="XAMPP"/>
   &#8201;
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/WampServer-logo.svg" height="42" alt="WAMP"/>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/WampServer-logo.svg" height="42" alt="WAMP" title="WAMP"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/mamp/02749C" height="42" alt="MAMP"/>
+  <img src="https://cdn.simpleicons.org/mamp/02749C" height="42" alt="MAMP" title="MAMP"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/vmware/607078" height="42" alt="VMware"/>
+  <img src="https://cdn.simpleicons.org/vmware/607078" height="42" alt="VMware" title="VMware"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/hoppscotch/31C48D" height="42" alt="Hoppscotch"/>
+  <img src="https://cdn.simpleicons.org/hoppscotch/31C48D" height="42" alt="Hoppscotch" title="Hoppscotch"/>
 </p>
 
 <br>
 
 ### 💻 Operating Systems
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="42" alt="Windows"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="42" alt="Windows" title="Windows"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="42" alt="Ubuntu"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="42" alt="Ubuntu" title="Ubuntu"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="42" alt="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="42" alt="Linux" title="Linux"/>
   &#8201;
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ChromeOS_Logo.svg" width="65" alt="ChromeOS"/>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ChromeOS_Logo.svg" width="65" alt="ChromeOS" title="ChromeOS"/>
 </p>
 
 ---
