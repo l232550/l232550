@@ -177,12 +177,21 @@ const tooba = {
   </a>
 </p>
 
+
 ### 📈 Contribution Graph
 <p align="center">
   <a href="https://github.com/l232550">
-    <img src="https://github-act-graph.rodriaum.com/graph?username=l232550&theme=tokyo-night&hide_border=true" alt="Tooba's GitHub Activity Graph" />
+    <img
+      src="https://github-act-graph.rodriaum.com/graph?username=l232550&theme=github-light&hide_border=true#gh-light-mode-only"
+      alt="Tooba's GitHub Activity Graph (Light Mode)"
+    />
+    <img
+      src="https://github-act-graph.rodriaum.com/graph?username=l232550&theme=github-dark&hide_border=true#gh-dark-mode-only"
+      alt="Tooba's GitHub Activity Graph (Dark Mode)"
+    />
   </a>
 </p>
+
 
 ### 🌅 Always Remember
 <p align="center">
