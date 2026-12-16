@@ -132,7 +132,7 @@ const tooba = {
   &#8201;
   <img src="https://cdn.simpleicons.org/clickup/7B68EE" height="42" alt="ClickUp" title="ClickUp"/>
   &#8201;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/slack.svg" height="42" alt="Slack" title="Slack"/>
+  <img src="https://webpilots.net/api/v1/icons/slack/color.svg" height="42" alt="Slack" title="Slack"/>
 </p>
 
 <br>
