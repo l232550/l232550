@@ -20,9 +20,7 @@ const tooba = {
 
 ## My Technical Stack
 
-<br>
-
-### 🛠️ Programming Languages
+### ▪️ Programming Languages
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="42" alt="C++" title="C++"/>
   &#8201;
@@ -43,7 +41,7 @@ const tooba = {
 
 <br>
 
-### 🌐 Web Technologies & Frameworks
+### ▪️ Web Technologies & Frameworks
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="42" alt="HTML5" title="HTML5"/>
   &#8201;
@@ -58,7 +56,7 @@ const tooba = {
 
 <br>
 
-### 🗄️ Databases
+### ▪️ Databases
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="MS SQL Server" title="MS SQL Server"/>
   &#8201;
@@ -73,7 +71,7 @@ const tooba = {
 
 <br>
 
-### 📊 Data Science & Machine Learning
+### ▪️ Data Science & Machine Learning
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="42" alt="NumPy" title="NumPy"/>
   &#8201;
@@ -111,7 +109,7 @@ const tooba = {
 
 <br>
 
-### 💻 Development Tools
+### ▪️ Development Tools
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg" height="42" alt="Visual Studio" title="Visual Studio"/>
   &#8201;
@@ -124,7 +122,7 @@ const tooba = {
 
 <br>
 
-### ⚙️ Collaboration
+### ▪️ Collaboration
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>
   &#8201;
@@ -139,7 +137,7 @@ const tooba = {
 
 <br>
 
-### 🌐 Servers & Utilities
+### ▪️ Servers & Utilities
 <p>
   <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="42" alt="XAMPP" title="XAMPP"/>
   &#8201;
@@ -154,7 +152,7 @@ const tooba = {
 
 <br>
 
-### 💻 Operating Systems
+### ▪️ Operating Systems
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="42" alt="Windows" title="Windows"/>
   &#8201;
