@@ -96,13 +96,13 @@ const tooba = {
 
 <br>
 
-### 🤖 Agentic Development & Coding Assistants
+### ▪️ Agentic Development & Coding Assistants
 <p>
   <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" height="42" alt="GitHub Copilot" title="GitHub Copilot"/>
   &#8201;
   <img src="https://cdn.simpleicons.org/cursor/FFFFFF" height="42" alt="Cursor" title="Cursor"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/google/4285F4" height="42" alt="Google Antigravity" title="Google Antigravity"/>
+  <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg" height="42" alt="Google Antigravity" title="Google Antigravity"/>
   &#8201;
   <img src="https://cdn.simpleicons.org/anthropic/D97757" height="42" alt="Claude Code" title="Claude Code"/>
 </p>
@@ -132,7 +132,7 @@ const tooba = {
   &#8201;
   <img src="https://cdn.simpleicons.org/clickup/7B68EE" height="42" alt="ClickUp" title="ClickUp"/>
   &#8201;
-  <img src="https://cdn.simpleicons.org/slack/36C5F0" height="42" alt="Slack" title="Slack"/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/slack.svg" height="42" alt="Slack" title="Slack"/>
 </p>
 
 <br>
